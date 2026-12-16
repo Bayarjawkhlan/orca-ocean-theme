@@ -1,0 +1,39 @@
+{
+  "manifestVersion": 2,
+  "id": "ocean-theme",
+  "name": "Ocean + Theme",
+  "version": "1.1.0",
+  "execution": "data",
+  "description": "T3 Code's Ocean dark colors for the app, agents and terminal, with Mhammed Talhaouy's Theme colors in the code editor.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "ocean",
+        "title": "Ocean",
+        "path": "themes/ocean.json"
+      },
+      {
+        "id": "editor",
+        "title": "Theme (editor)",
+        "path": "themes/editor.json"
+      },
+      {
+        "id": "editor-ocean",
+        "title": "Theme on Ocean (editor)",
+        "path": "themes/editor-ocean.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "ocean-terminal",
+        "title": "Ocean",
+        "path": "themes/ocean-terminal.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
