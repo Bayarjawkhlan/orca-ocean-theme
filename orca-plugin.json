@@ -2,9 +2,9 @@
   "manifestVersion": 2,
   "id": "ocean-theme",
   "name": "Ocean + Theme",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "execution": "data",
-  "description": "T3 Code's Ocean dark colors for the app, agents and terminal, with Mhammed Talhaouy's Theme colors in the code editor.",
+  "description": "T3 Code's Ocean colors, dark and light, for the app, agents and terminal, with Mhammed Talhaouy's Theme colors in the code editor.",
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.246"
@@ -13,25 +13,45 @@
     "themes": [
       {
         "id": "ocean",
-        "title": "Ocean",
+        "title": "Ocean Dark",
         "path": "themes/ocean.json"
       },
       {
+        "id": "ocean-light",
+        "title": "Ocean Light",
+        "path": "themes/ocean-light.json"
+      },
+      {
         "id": "editor",
-        "title": "Theme (editor)",
+        "title": "Theme Dark (editor)",
         "path": "themes/editor.json"
       },
       {
+        "id": "editor-light",
+        "title": "Theme Light (editor)",
+        "path": "themes/editor-light.json"
+      },
+      {
         "id": "editor-ocean",
-        "title": "Theme on Ocean (editor)",
+        "title": "Theme on Ocean Dark (editor)",
         "path": "themes/editor-ocean.json"
+      },
+      {
+        "id": "editor-ocean-light",
+        "title": "Theme on Ocean Light (editor)",
+        "path": "themes/editor-ocean-light.json"
       }
     ],
     "terminalThemes": [
       {
         "id": "ocean-terminal",
-        "title": "Ocean",
+        "title": "Ocean Dark",
         "path": "themes/ocean-terminal.json"
+      },
+      {
+        "id": "ocean-light-terminal",
+        "title": "Ocean Light",
+        "path": "themes/ocean-light-terminal.json"
       }
     ]
   },
